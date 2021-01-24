@@ -5,6 +5,6 @@
 * FPGA soportadas.
 * Formatos de ROM soportados.
   * ROM standard de 2,4 y 8kb.
-  * ROM de 12KB [Procedimiento de conversíon](Conversion12k)
+  * ROM de 12KB (Formato utilizado por Soren Gust). [Procedimiento de conversíon](Conversion12k)
  
 
