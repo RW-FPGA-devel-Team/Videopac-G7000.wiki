@@ -16,3 +16,5 @@ Para poder utilizarlos en una consola real o en una FPGA, hace falta "grabar" un
 * "pegar" todos los trozos ocupando el primer kb del banco con el fichero vacio.
 
        `$ cat blank.bin xaa blank.bin xab blank.bin xac blank.bin xad > ktaa.bin`
+
+La ROM resultatnte debe medir exactamente **16384** Bytes.
